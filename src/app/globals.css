@@ -24,3 +24,79 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ----------------------------- Simulation UI ----------------------------- */
+
+.glass {
+  background: rgb(15 23 42 / 0.72);
+  border: 1px solid rgb(255 255 255 / 0.1);
+  border-radius: 1rem;
+  box-shadow: 0 20px 45px -25px rgb(0 0 0 / 0.85);
+  backdrop-filter: blur(14px);
+}
+
+.sim-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 2.35rem;
+  border-radius: 0.7rem;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  background: rgb(30 41 59 / 0.85);
+  padding: 0 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+
+.sim-button:hover {
+  border-color: rgb(255 255 255 / 0.28);
+  background: rgb(51 65 85 / 0.95);
+  transform: translateY(-1px);
+}
+
+.sim-button:active {
+  transform: translateY(0);
+}
+
+.sim-button.is-active {
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-color: rgb(16 185 129 / 0.6);
+  color: #fff;
+}
+
+/* class-picker chips */
+.type-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  height: 2.35rem;
+  border-radius: 0.7rem;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: rgb(30 41 59 / 0.6);
+  padding: 0 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  transition: all 140ms ease;
+}
+
+.type-chip:hover {
+  border-color: rgb(255 255 255 / 0.25);
+}
+
+.type-chip.is-active {
+  background: rgb(255 255 255 / 0.95);
+  color: #0f172a;
+  border-color: #fff;
+}
+
+.sim-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.sim-scroll::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 0.18);
+  border-radius: 999px;
+}

@@ -1,0 +1,617 @@
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  [90m4 |[0m
+  [90m5 |[0m [36mconst[0m [33mParkingSimulation[0m = dynamic(
+[31m[1m>[0m [90m6 |[0m   () => [36mimport[0m([32m"@/components/parking/ParkingSimulation"[0m),
+  [90m  |[0m         [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m   {
+  [90m8 |[0m     ssr: [36mfalse[0m,
+  [90m9 |[0m     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] Uncaught Error: ./src/app/page.tsx:6:9
+Module not found: Can't resolve '@/components/parking/ParkingSimulation'
+  4 |
+  5 | const ParkingSimulation = dynamic(
+> 6 |   () => import("@/components/parking/ParkingSimulation"),
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |   {
+  8 |     ssr: false,
+  9 |     loading: () => (
+
+Import map: aliased to relative './src/components/parking/ParkingSimulation' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:6:9)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./src/app/page.tsx:6:9)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
